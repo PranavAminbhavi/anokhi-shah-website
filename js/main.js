@@ -6,7 +6,7 @@
 const CONFIG = {
   whatsapp: "919075696000",
   phoneDisplay: "+91 90756 96000",
-  email: "hello@example.com",    // TODO
+  email: "anokhishah01@gmail.com",
 };
 
 document.documentElement.classList.remove("no-js");
@@ -295,16 +295,3 @@ document.querySelectorAll(".tool-form").forEach((f) => {
   f.addEventListener("input", (e) => e.target.classList.remove("is-invalid"));
 });
 form.addEventListener("input", (e) => e.target.classList.remove("is-invalid"));
-
-/* ---------- Journal filter ---------- */
-const chips = document.querySelectorAll(".journal-filter .chip");
-chips.forEach((chip) =>
-  chip.addEventListener("click", () => {
-    chips.forEach((c) => {
-      c.classList.toggle("is-active", c === chip);
-      c.setAttribute("aria-pressed", String(c === chip));
-    });
-    const f = chip.dataset.filter;
-    document.querySelectorAll(".post").forEach((p) => p.classList.toggle("is-hidden", f !== "all" && p.dataset.type !== f));
-  })
-);
